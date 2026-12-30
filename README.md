@@ -4,6 +4,26 @@ An interactive desktop application that combines Machine Learning,
 Industrial Automation and Robotics to simulate and optimise yarn
 cone packaging operations.
 
+## Application Preview
+
+![ConeFlow Packaging Simulator](dashboard.png)
+
+### Sample Simulation Results
+
+| Parameter | Result |
+|---|---|
+| Cones per Carton | 24 |
+| Total Cartons | 100 |
+| Total Cones | 2,400 |
+| Packaging Configurations Evaluated | 9 |
+| Optimisation Objective | Lowest Cost |
+| Predicted Cycle Time | 85.3 seconds |
+| Estimated Cost per Carton | ₹49.64 |
+| Total Production Time | 142.2 minutes |
+| Total Estimated Cost | ₹4,964 |
+
+*Results are generated using synthetic data for demonstration purposes.*
+
 ## Project Overview
 
 Inspired by my industrial internship at Sintex Yarns, a member of
